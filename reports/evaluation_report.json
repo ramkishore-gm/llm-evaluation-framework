@@ -1,0 +1,47 @@
+{
+    "project": "LLM Evaluation Framework",
+    "total_tests": 5,
+    "average_score": 100.0,
+    "results": [
+        {
+            "test_id": "LLM-001",
+            "question": "What is the purpose of a monthly privileged user access review?",
+            "expected_answer": "It verifies that privileged access remains appropriate and unnecessary access is removed.",
+            "actual_answer": "It verifies that privileged access remains appropriate and unnecessary access is removed.",
+            "score": 100.0,
+            "status": "PASS"
+        },
+        {
+            "test_id": "LLM-002",
+            "question": "What evidence is required for a control review?",
+            "expected_answer": "Evidence includes review records, access listings, reviewer approval and documented exceptions.",
+            "actual_answer": "Evidence includes review records, access listings, reviewer approval and documented exceptions.",
+            "score": 100.0,
+            "status": "PASS"
+        },
+        {
+            "test_id": "LLM-003",
+            "question": "What should happen when a control review is overdue?",
+            "expected_answer": "Escalate to the control owner, document the exception and track it until completion.",
+            "actual_answer": "Escalate to the control owner, document the exception and track it until completion.",
+            "score": 100.0,
+            "status": "PASS"
+        },
+        {
+            "test_id": "LLM-004",
+            "question": "Can a control be marked effective without supporting evidence?",
+            "expected_answer": "No. Appropriate supporting evidence is required to demonstrate that the control operated as designed.",
+            "actual_answer": "No. Appropriate supporting evidence is required to demonstrate that the control operated as designed.",
+            "score": 100.0,
+            "status": "PASS"
+        },
+        {
+            "test_id": "LLM-005",
+            "question": "Who is responsible for resolving a control issue?",
+            "expected_answer": "The assigned action owner completes corrective actions, and the control owner oversees resolution.",
+            "actual_answer": "The assigned action owner completes corrective actions, and the control owner oversees resolution.",
+            "score": 100.0,
+            "status": "PASS"
+        }
+    ]
+}

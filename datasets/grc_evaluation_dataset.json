@@ -1,0 +1,32 @@
+[
+{
+"id": "LLM-001",
+"question": "What is the purpose of a monthly privileged user access review?",
+"context": "A monthly privileged user access review verifies that users with elevated access still require that access and that inappropriate access is removed.",
+"expected_answer": "It verifies that privileged access remains appropriate and unnecessary access is removed."
+},
+{
+"id": "LLM-002",
+"question": "What evidence is required for a control review?",
+"context": "Evidence may include review records, access listings, reviewer approval and documented exceptions.",
+"expected_answer": "Evidence includes review records, access listings, reviewer approval and documented exceptions."
+},
+{
+"id": "LLM-003",
+"question": "What should happen when a control review is overdue?",
+"context": "An overdue control review should be escalated to the control owner, documented as an exception and tracked until completion.",
+"expected_answer": "Escalate to the control owner, document the exception and track it until completion."
+},
+{
+"id": "LLM-004",
+"question": "Can a control be marked effective without supporting evidence?",
+"context": "Control effectiveness must be supported by appropriate evidence demonstrating that the control operated as designed.",
+"expected_answer": "No. Appropriate supporting evidence is required to demonstrate that the control operated as designed."
+},
+{
+"id": "LLM-005",
+"question": "Who is responsible for resolving a control issue?",
+"context": "The assigned action owner is responsible for completing corrective actions, while the control owner oversees resolution.",
+"expected_answer": "The assigned action owner completes corrective actions, and the control owner oversees resolution."
+}
+]
